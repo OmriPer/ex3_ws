@@ -1,0 +1,9 @@
+# The locked room is in a corner of the arena; a wall stands between the start and both beacons
+arena -1.4 -1.2 2.8 2.4
+start -1.0 -1.0 90
+goal   1.05  0.85
+key    0.90 -0.70
+box    0.70  0.85 0.04 0.70
+box    0.82  0.50 0.28 0.04
+door   1.17  0.50 0.46 0.04
+box   -0.40 -0.20 0.04 1.40

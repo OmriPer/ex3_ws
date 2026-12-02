@@ -1,0 +1,11 @@
+# The door is open and the goal is the nearer beacon: the robot drives straight through the doorway to the goal
+arena -1.4 -1.2 2.8 2.4
+start -1.0 -0.1 0
+goal 0.6 0.2
+key 1.1 -0.9
+box 0.6 -0.15 0.74 0.04
+box 0.6 0.55 0.74 0.04
+box 0.95 0.2 0.04 0.74
+box 0.25 -0.095 0.04 0.07
+box 0.25 0.495 0.04 0.07
+door 0.25 0.2 0.04 0.52 open

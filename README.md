@@ -24,8 +24,6 @@ Write the escape twice: once with **Bug1** (in `controller_bug1`) and once with 
 
 In the test arenas the robot can always escape: the key can always be reached, and the goal can be reached once the door is open.
 
-If your robot heads for a beacon it cannot reach, it must **find that out** and not drive around the obstacle forever. Both Bug1 and Bug2 can tell when the goal cannot be reached.
-
 LEDs:
 - **Blue** while going towards a beacon.
 - **Yellow** while following an obstacle.
